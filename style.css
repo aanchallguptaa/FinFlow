@@ -1,0 +1,15 @@
+/* static/css/style.css */
+
+/* Custom styles for the tab buttons */
+.tab-button {
+    @apply px-6 py-3 text-lg font-medium text-gray-700 hover:text-indigo-700 hover:bg-gray-50 rounded-t-lg transition duration-300;
+}
+
+.tab-button.active {
+    @apply bg-indigo-600 text-white;
+}
+
+/* Ensure body font is Inter, as specified in HTML */
+body {
+    font-family: 'Inter', sans-serif;
+}
